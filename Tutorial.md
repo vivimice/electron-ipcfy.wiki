@@ -12,7 +12,7 @@ function workOnJob(id: number, value: string): void {
 }
 ```
 
-First, we abstract an interface from it, and ipcfy it using topic `job`:
+First, we abstract an interface from it, and ipcfy it using a specific topic (eg. `job`):
 
 ```ts
 // file: job-ipc.ts
