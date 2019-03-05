@@ -25,7 +25,7 @@ export const jobService = ipcfy<JobService>('job');
 
 Second, we provide the actual implentation on previously attached topic `job` in one specific process as you like -- main / renderer whatever :)
 
-```
+```ts
 // In your intended process
 import { jobService } from './job-ipc';
 
