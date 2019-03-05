@@ -1,5 +1,3 @@
-# Home
-
 Welcome to use electron-ipcfy !
 
 ## English
